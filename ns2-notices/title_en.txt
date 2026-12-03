@@ -1,8 +1,7 @@
-We've added a notice panel!
-From now on, important announcements, urgent updates,
-and other news will be posted here.
-Thank you so much for playing NS2!
-
-I also share real-time updates on what I'm working on over on X,
-so I'd love it if you'd give me a follow there too! ★
-— Ayano
+Thank you very much for playing NS2.
+I have confirmed an issue in Stage 3 of the Soil Temple
+where some of the placed items cannot be collected.
+I plan to release an updated version that resolves this
+issue and allows these items to be collected normally.
+I apologize for any inconvenience this may have caused.
+Ayano
