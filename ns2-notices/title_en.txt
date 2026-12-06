@@ -1,7 +1,6 @@
-Thank you very much for playing NS2.
-I have confirmed an issue in Stage 3 of the Soil Temple
-where some of the placed items cannot be collected.
-I plan to release an updated version that resolves this
-issue and allows these items to be collected normally.
-I apologize for any inconvenience this may have caused.
-Ayano
+Thank you very much for always playing NS2!
+2026/12/06 11:25
+The updated 20261206 version, which fixes the bug that prevented
+certain items from being obtained, is now available on Ci-en.
+Please be sure to download the latest version!
+From Ayano ★
